@@ -1,0 +1,45 @@
+.root {
+  width: 100vw;
+  height: 0;
+  display: flex;
+  flex-wrap: nowrap;
+  position: fixed;
+  top: 0;
+  left: 0;
+  z-index: 9999;
+}
+
+.transitionStripe {
+  background: #000;
+  height: 110vh;
+  animation: stripeUp 1s forwards;
+  border-bottom-right-radius: 50px;
+  border-bottom-left-radius: 50px;
+}
+
+@keyframes stripeUp {
+  0% {
+    height: 110vh;
+  }
+  100% {
+    height: 0;
+  }
+}
+
+@keyframes stripeDown {
+  0% {
+    height: 0;
+  }
+  100% {
+    height: 110vh;
+  }
+}
+
+.page-transition {
+  .transitionStripe {
+    background: #000;
+    width: 20%;
+    height: 0vh;
+    animation-name: stripeDown;
+  }
+}

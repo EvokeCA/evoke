@@ -1,0 +1,48 @@
+.root {
+  width: 100%;
+  position: fixed;
+  top: 0;
+  left: 0;
+  z-index: 1000;
+  background: rgba(255, 255, 255, 0.8);
+  backdrop-filter: blur(20px);
+}
+
+.inner {
+  padding: 24px;
+  display: flex;
+  justify-content: space-between;
+}
+
+.logo {
+  width: 414px;
+  cursor: none;
+
+  @media (max-width: 1024px) {
+    width: 200px;
+  }
+}
+
+.menu {
+  display: flex;
+  align-items: center;
+  gap: 69px;
+  padding-right: 15px;
+  font-family: "Sohne Mono";
+  font-size: 20px;
+  text-transform: uppercase;
+
+  @media (max-width: 1024px) {
+    display: none;
+  }
+}
+
+.mobileMenu {
+  display: none;
+  align-items: center;
+  align-content: center;
+
+  @media (max-width: 1024px) {
+    display: flex;
+  }
+}

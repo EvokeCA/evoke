@@ -1,0 +1,28 @@
+.gallery {
+  width: 100%;
+  display: grid;
+  grid-template-columns: repeat(6, 1fr);
+  gap: 1px;
+
+  @media (max-width: 1280px) {
+    grid-template-columns: repeat(4, 1fr);
+  }
+
+  @media (max-width: 1024px) {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+.galleryImageWrapper {
+  position: relative;
+  max-width: 320px;
+  max-height: 320px;
+  width: 100%;
+  height: 100%;
+  aspect-ratio: 1;
+}
+
+.galleryImage {
+  object-fit: cover;
+  display: block;
+}

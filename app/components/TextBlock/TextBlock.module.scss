@@ -1,0 +1,16 @@
+.root {
+  background: #d9d9d9;
+}
+
+.inner {
+  padding: 24px;
+
+  p {
+    line-height: 1.5;
+    font-size: 24px;
+
+    @media (max-width: 1024px) {
+      font-size: 12px;
+    }
+  }
+}

@@ -1,0 +1,10 @@
+.cursor {
+  position: fixed;
+  top: -1000;
+  left: -1000;
+  width: 100px;
+  height: 100px;
+  pointer-events: none;
+  z-index: 9999;
+  mix-blend-mode: difference;
+}

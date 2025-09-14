@@ -1,0 +1,30 @@
+.footer {
+  width: 100%;
+  background: #d9d9d9;
+}
+
+.inner {
+  padding: 24px;
+  display: grid;
+  grid-template-columns: auto 1fr auto;
+  grid-gap: 24px;
+  align-items: center;
+  justify-items: center;
+}
+
+.link {
+  font-family: "Sohne Mono";
+  font-size: 14px;
+  text-transform: uppercase;
+  text-decoration: underline;
+}
+
+.copyright {
+  font-family: "Sohne Mono";
+  font-size: 12px;
+  font-weight: 300;
+
+  @media (max-width: 1024px) {
+    text-align: right;
+  }
+}
